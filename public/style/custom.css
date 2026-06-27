@@ -1,0 +1,15 @@
+/* style/custom.css atau di dalam style/main.css */
+
+/* Gaya untuk tombol merah kustom */
+.btn-custom-red {
+    background-color: #ff4747; /* Warna merah Bootstrap */
+    /* border-color: #3b1519ff; */
+    color: #fff; /* Teks berwarna putih */
+}
+
+/* Gaya saat tombol di-hover (diarahkan kursor) */
+.btn-custom-red:hover {
+    background-color: #f11c1cff; /* Warna merah sedikit lebih gelap */
+    /* border-color: #bd2130; */
+    color: #fff;
+}
